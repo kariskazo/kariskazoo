@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>My Personal Website</title>
+    </head>
+    <body background="images/2.jpg" link="#000" alink="#6DB08B" vlink="#000">
+      <table border="1" align="center" bgcolor="	#F5FFFA" bgcolor="#AFEEEE"" width="80%" height="100px" cellpadding="10px">
+        <h3 align="center">
+            <font face="cinzel">
+                <tr>
+                    <th colspan="5"><h1><font color="#7BA3A0
+">𝜗ৎ˙˙★ ── Personal Website ──★ ˙🍓 ̟ !!</font></h1></th>
+                </tr>
+                <tr height="2px" align="center">
+                    <td colspan="4"><a href="index.html">🏠<br>Kembali ke Beranda</a></td>
+                    </tr>
+            </font>
+        </h3></table>
+        <fieldset width="50%">
+            <legend><h2>Buku Tamu</h2></legend>
+
+
+  <form id="guestbook-form">
+    <input type="text" id="name" name="name" placeholder="Nama kamu" required /><br><br>
+    <input type="email" id="email" name="email" placeholder="Email kamu" required /><br><br>
+    <textarea id="message" name="message" rows="4" placeholder="Tulis pesan kamu di sini..." required></textarea><br><br>
+
+    <button type="submit">Kirim</button>
+  </form>
+
+  <div id="messages-container">
+    <!-- Pesan-pesan tamu akan muncul di sini -->
+  </div>
+
+  <script>
+    const form = document.getElementById('guestbook-form');
+    const messagesContainer = document.getElementById('messages-container');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+
+      if (name && email && message) {
+        const messageDiv = document.createElement('div');
+        messageDiv.innerHTML = "<strong>" + name + "</strong> (" + email + ")<br>" + message + "<hr>";
+
+        messagesContainer.insertBefore(messageDiv, messagesContainer.firstChild);
+
+        form.reset();
+      }
+    });
+  </script></table></fieldset>
+
+</body>
+</html>
+
+        
